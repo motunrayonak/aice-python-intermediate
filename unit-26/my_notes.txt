@@ -1,0 +1,5 @@
+Welcome to python file handling.
+I am learning how to work with files.
+The with statement makes file handling easier.
+The readiness () method reads all lines. 
+python is an interesting programming language.
